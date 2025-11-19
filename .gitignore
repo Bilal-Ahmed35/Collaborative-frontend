@@ -1,0 +1,36 @@
+# ────────────────
+# Node Modules
+# ────────────────
+node_modules/
+**/node_modules/
+
+# ────────────────
+# Environment Files (Backend + Frontend)
+# ────────────────
+.env
+.env.*
+**/.env
+**/.env.*
+
+# ────────────────
+# Build Output (React, Next.js, Node)
+# ────────────────
+dist/
+build/
+.next/
+out/
+
+# ────────────────
+# Logs
+# ────────────────
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ────────────────
+# IDE / System Files
+# ────────────────
+.DS_Store
+.vscode/
+.idea/
